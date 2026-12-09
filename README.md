@@ -1,16 +1,31 @@
-## Hi there 👋
+# fugui 官网最新地址
 
-<!--
-**fugui188/fugui188** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+更新时间：`[填写日期，YYYY-MM-DD]`
 
-Here are some ideas to get you started:
+**fugui 官网入口**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 官网：[填写官网完整网址]
+- 备用入口一：[填写备用网址]
+- 备用入口二：[填写备用网址]
+
+**fugui 永久地址**：[如有，填写长期使用的域名]
+
+**fugui 官方公告**：[填写公告渠道名称和链接]
+
+## 网址失效后，如何获取最新地址？
+
+1. **官方公告**：[填写公告频道或社交账号链接]
+2. **联系邮箱**：[填写公开邮箱]
+
+## 联系我们
+
+- **商务合作**：[填写商务联系方式]
+- **问题反馈**：[填写客服或反馈入口]
+
+## 常见问题：网址打不开怎么办？
+
+1. 确认复制了完整网址，包括开头的 `https://`。
+2. 如果官网暂时打不开，可以尝试本页列出的备用入口。
+3. 如果备用入口也无法打开，请通过官方公告获取最新地址。
+
+可以收藏本页，方便下次查找 fugui 的访问入口。
